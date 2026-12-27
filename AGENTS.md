@@ -38,6 +38,12 @@ Run the Pest test suite:
 composer test
 ```
 
+Run a single test file:
+
+```bash
+composer test tests/MorphCleanupTest.php
+```
+
 Run tests with coverage:
 
 ```bash
@@ -184,8 +190,8 @@ composer format
   artifacts if they appear locally.
 - Do not add app-only assumptions unless tests or docs cover consuming-app
   behavior.
-- Keep source changes compatible with PHP `^8.2`, Laravel `^11.0|^12.0`, and
-  the Testbench matrix in CI.
+- Keep source changes compatible with PHP `^8.2`, Laravel
+  `^11.0|^12.0|^13.0`, and the Testbench matrix in CI.
 - Use `composer test`, `composer test:types`, and `composer format` for behavior,
   static analysis, and style verification when touching PHP code.
 - Avoid broad relation support changes without tests for transaction rollback,
