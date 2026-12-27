@@ -168,8 +168,7 @@ composer format
 
 - The package is MIT licensed; see `LICENSE.md`.
 - Dependabot checks GitHub Actions and Composer dependencies weekly.
-- CI auto-merges Dependabot semver-minor and semver-patch PRs through
-  `pull_request_target`.
+- Dependabot PRs are reviewed and merged in regular maintenance runs.
 - Security reports are routed to the GitHub security policy from the issue
   template config.
 - No secrets or environment files are committed in the repository.
