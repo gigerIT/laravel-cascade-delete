@@ -7,5 +7,5 @@ contact_links:
     url: https://github.com/gigerit/laravel-cascade-delete/discussions/new?category=ideas
     about: Share ideas for new features
   - name: Report a security issue
-    url: https://github.com/gigerit/laravel-cascade-delete/security/policy
-    about: Learn how to notify us for sensitive bugs
+    url: https://github.com/gigerIT/laravel-cascade-delete/security/advisories/new
+    about: Report sensitive bugs privately
