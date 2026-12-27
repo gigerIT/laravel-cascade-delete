@@ -108,8 +108,9 @@ orphan rows with `whereNotExists` queries.
 - The package is MIT licensed; see `LICENSE.md`.
 - Dependabot checks GitHub Actions and Composer dependencies weekly.
 - Dependabot PRs are reviewed and merged in regular maintenance runs.
-- Security reports are routed to the GitHub security policy from the issue
-  template config.
+- The issue template config routes security reports to GitHub private
+  vulnerability reporting:
+  https://github.com/gigerIT/laravel-cascade-delete/security/advisories/new
 - No secrets or environment files are committed in the repository.
 
 ## Agent Guardrails
