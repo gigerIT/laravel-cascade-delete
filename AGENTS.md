@@ -154,7 +154,7 @@ orphan rows with `whereNotExists` queries.
 - PHPUnit is configured by `phpunit.xml.dist` with random test order and strict
   warning, risky-test, empty-suite, and output handling.
 - CI runs Pest on Ubuntu and Windows across PHP 8.2, 8.3, and 8.4 with Laravel
-  11 and 12.
+  11, 12, and 13 (Laravel 13 needs PHP 8.3 or higher).
 
 Run locally:
 
@@ -168,8 +168,7 @@ composer format
 
 - The package is MIT licensed; see `LICENSE.md`.
 - Dependabot checks GitHub Actions and Composer dependencies weekly.
-- CI auto-merges Dependabot semver-minor and semver-patch PRs through
-  `pull_request_target`.
+- Dependabot PRs are reviewed and merged in regular maintenance runs.
 - Security reports are routed to the GitHub security policy from the issue
   template config.
 - No secrets or environment files are committed in the repository.
