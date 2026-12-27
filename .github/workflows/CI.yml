@@ -70,8 +70,11 @@ jobs:
             laravel: '13.*'
         include:
           # Explicitly map Laravel versions to their required Testbench versions
+          # Laravel 11 is end-of-life: every tagged release has advisories, so with
+          # security blocking Composer installs the dev branch or nothing at all
           - laravel: '11.*'
             testbench: '9.*'
+            composer-flags: --no-security-blocking
           - laravel: '12.*'
             testbench: '10.*'
           - laravel: '13.*'
@@ -102,7 +105,7 @@ jobs:
       - name: Install dependencies
         run: |
           composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --dev --no-interaction --no-update
-          composer update --${{ matrix.stability }} --prefer-dist --no-interaction
+          composer update --${{ matrix.stability }} --prefer-dist --no-interaction ${{ matrix.composer-flags }}
 
       - name: List Installed Dependencies
         run: composer show -D

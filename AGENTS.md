@@ -154,7 +154,7 @@ orphan rows with `whereNotExists` queries.
 - PHPUnit is configured by `phpunit.xml.dist` with random test order and strict
   warning, risky-test, empty-suite, and output handling.
 - CI runs Pest on Ubuntu and Windows across PHP 8.2, 8.3, and 8.4 with Laravel
-  11 and 12.
+  11, 12, and 13 (Laravel 13 needs PHP 8.3 or higher).
 
 Run locally:
 
