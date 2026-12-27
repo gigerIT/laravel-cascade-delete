@@ -24,6 +24,11 @@ _ide_helper_models.php
 /.fleet
 /.vscode
 
+# Agents (per user)
+/.claude/settings.local.json
+/.claude/worktrees/
+/CLAUDE.local.md
+
 # Misc
 phpunit.xml
 phpstan.neon
