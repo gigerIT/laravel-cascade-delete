@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.6](https://github.com/gigerIT/laravel-cascade-delete/compare/v1.3.5...v1.3.6) (2026-12-27)
+
+
+### Bug Fixes
+
+* remove alias for a facade that does not exist ([6489546](https://github.com/gigerIT/laravel-cascade-delete/commit/64895462eb2a4bbd7523a2dd45e1c96290d7fd27))
+* remove alias for a facade that does not exist ([9fef132](https://github.com/gigerIT/laravel-cascade-delete/commit/9fef132478c917c212a4aa5bb242956263feb5c7))
+
 ## [1.3.5](https://github.com/gigerIT/laravel-cascade-delete/compare/v1.3.4...v1.3.5) (2026-10-22)
 
 
