@@ -38,8 +38,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Gigerit\\LaravelCascadeDelete\\Tests\\": "tests/",
-            "Workbench\\App\\": "workbench/app/"
+            "Gigerit\\LaravelCascadeDelete\\Tests\\": "tests/"
         }
     },
     "scripts": {
@@ -61,10 +60,7 @@
         "laravel": {
             "providers": [
                 "Gigerit\\LaravelCascadeDelete\\LaravelCascadeDeleteServiceProvider"
-            ],
-            "aliases": {
-                "LaravelCascadeDelete": "Gigerit\\LaravelCascadeDelete\\Facades\\LaravelCascadeDelete"
-            }
+            ]
         }
     },
     "minimum-stability": "dev",
